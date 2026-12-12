@@ -1278,3 +1278,10 @@ h3.card-title {
     transform: none;
   }
 }
+
+/* Forced row break inside pill groups */
+.area-break { flex-basis: 100%; height: 0; }
+
+/* Team section */
+.team-roles { margin-top: var(--space-8); }
+.team-highlights { margin-top: var(--space-10); }

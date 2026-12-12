@@ -105,3 +105,14 @@
   var yearEl = document.querySelector('[data-year]');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
+
+/* Open an FAQ item when linked directly (e.g. services.html#one-role) */
+(function () {
+  function openHash() {
+    var id = location.hash.slice(1);
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'center' }); }
+  }
+  window.addEventListener('hashchange', openHash);
+  if (document.readyState !== 'loading') openHash(); else document.addEventListener('DOMContentLoaded', openHash);
+})();
